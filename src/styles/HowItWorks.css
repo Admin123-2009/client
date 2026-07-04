@@ -1,0 +1,76 @@
+.how {
+  padding: 90px 10%;
+  text-align: center;
+  background: #f9fafb;
+}
+
+.how h2 {
+  font-size: 2.5rem;
+  color: #111827;
+}
+
+.how-subtitle {
+  color: #6b7280;
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.how-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.how-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+/* HOVER */
+.how-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* NUMBER CIRCLE */
+.how-card span {
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.how-card h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.how-card p {
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .how-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .how-container {
+    grid-template-columns: 1fr;
+  }
+}

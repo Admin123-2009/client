@@ -1,0 +1,13 @@
+/* Remove default spacing from the browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set styles for the whole webpage */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}

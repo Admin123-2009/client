@@ -1,0 +1,38 @@
+.signup-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.signup-left {
+  flex: 1;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+.signup-left h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.signup-left h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.signup-left p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+.signup-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fc;
+}

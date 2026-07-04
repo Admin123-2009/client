@@ -1,0 +1,149 @@
+
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+/* TOP SECTION (TEXT + IMAGE) */
+.hero-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* TEXT */
+.hero-text h1 {
+  font-size: 3.8rem;
+  line-height: 1.1;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #6b7280;
+  max-width: 550px;
+  margin-bottom: 35px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.primary-btn {
+  padding: 14px 30px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  padding: 14px 30px;
+  background: white;
+  border: 2px solid #4f46e5;
+  color: #4f46e5;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.hero-image img {
+  width: 100%;
+  max-width: 650px;  /* 👈 increase this */
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* STATS SECTION */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.stats div {
+  background: white;
+  padding: 18px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  min-width: 140px;
+  transition: transform 0.2s ease;
+}
+
+.stats div:hover {
+  transform: translateY(-5px);
+}
+
+.stats h3 {
+  font-size: 2.4rem;
+  margin: 0;
+  color: #4f46e5;
+}
+
+.stats p {
+  margin-top: 6px;
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-image img {
+    max-width: 90%;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+
+
+.hero-text, .hero-image {
+  animation: fadeUp 0.8s ease-in-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

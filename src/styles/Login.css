@@ -1,0 +1,38 @@
+.login-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+.login-left h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.login-left h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.login-left p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fc;
+}

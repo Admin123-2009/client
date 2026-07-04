@@ -1,0 +1,78 @@
+.about {
+  padding: 100px 10%;
+  background: #f9fafb;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-left {
+  flex: 2;
+}
+
+.about-left h2 {
+  font-size: 2.7rem;
+  color: #111827;
+  margin-bottom: 20px;
+}
+
+.about-intro {
+  font-size: 1.15rem;
+  color: #6b7280;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.about-points {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.point {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.point h3 {
+  margin-bottom: 10px;
+  color: #4f46e5;
+}
+
+.point p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.about-right {
+  flex: 1;
+}
+
+.quote-card {
+  background: #4f46e5;
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(79,70,229,0.3);
+}
+
+.quote-card h3 {
+  margin-bottom: 20px;
+}
+
+.quote-card p {
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+  }
+}
